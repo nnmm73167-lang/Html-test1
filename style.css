@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100vh;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding:0 21px;
+    align-items: center;
+    background-color:#ffffff;
+    box-shadow: 0 2px 1px  rgba(0, 0, 0, 0.2);
+}
+header h2{
+    font-size: 25px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+   
+}
+.hero{
+    background-color: rgba(43, 101, 57, 0.407);
+    padding: 20px 0 60px  0 ;
+    text-align: center;
+}
+.hero h3{
+    font-size: 40px;
+ margin-top: 40px;
+  
+   margin-block-end: 0;
+}
+.hero p{
+    font-size: 16px;
+}
+button{
+    background-color: rgb(41, 120, 52);
+    padding: 10px;
+    width: 220px;
+    margin-top: 16px;
+    font-size: 16px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-weight: 900;
+    border: none;
+}
+.club-Section{
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.club-Section h3{
+    font-size: 38px;
+}
+.clubs{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    width: 70vw;
+}
+.club{
+    border:  2px solid rgb(37, 37, 41);
+    border-radius: 12px;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    background-color: rgb(41, 120, 52);
+    padding: 1px;
+    color: #ffffff;
+    margin-top: 90px;
+}
